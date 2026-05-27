@@ -45,7 +45,7 @@ export default function IndiaMap() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
           >
-            <p className="text-primary font-semibold text-sm tracking-wider uppercase mb-3">
+            <p className="text-primary font-semibold text-xl tracking-wider uppercase mb-3">
               Our National Presence
             </p>
             <h2 className="font-heading font-bold text-3xl sm:text-4xl lg:text-5xl text-foreground mb-6">

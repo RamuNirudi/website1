@@ -38,7 +38,7 @@ export const NAV_ITEMS = [
   { label: "Infrastructure", path: "/buildings" },
   { label: "Environment", path: "/environment" },
   { label: "RLA & RLM", path: "/rla-rlm" },
-  { label: "U/G Survival Buildings", path: "/ug-survival" },
+  { label: "U/G Structures", path: "/ug-survival" },
   // { label: "Contact", path: "/contact" },
 ];
 
@@ -48,56 +48,56 @@ export const CORE_OFFERINGS = [
     path: "/telecom",
     icon: "Radio",
     description:
-      "End-to-end telecom engineering services including network planning, audits, implementation and optimization.",
+      "End-to-end telecom engineering services including planning, audits, implementation and optimization",
   },
   {
     title: "Railway",
     path: "/railway",
     icon: "TrainFront",
     description:
-      "Specialized in railway signalling, Kavach solutions and passive infrastructure engineering across railway zones.",
+      "Specialized railway signalling, Kavach solutions and passive infrastructure support.",
   },
   {
     title: "Innovation",
     path: "/innovation",
     icon: "Lightbulb",
     description:
-      "Driving innovation through our Idea Lab, R&D initiatives and advanced engineering solutions for the future.",
+      "Driving progress through Idea Lab, R&D initiatives and advanced engineering solutions. ",
   },
   {
     title: "Energy",
     path: "/energy",
     icon: "Zap",
     description:
-      "Delivering sustainable energy solutions across solar, renewable energy, power systems and integrations.",
+      "Sustainable energy solutions across solar, renewable systems and power integration.",
   },
   {
-    title: "Buildings & Industries",
+    title: "Infrastructure",
     path: "/buildings",
     icon: "Building2",
     description:
-      "Engineering smart, safe and sustainable buildings and industrial facilities with precision and quality.",
+      "Engineering smart, safe and scalable industrial and commercial structures.",
   },
   {
     title: "RLA & RLM",
     path: "/rla-rlm",
     icon: "Shield",
     description:
-      "Risk, Liability & Revenue assurance services along with lifecycle management for critical infrastructure.",
+      "Lifecycle management, residual life assessment and asset reliability solutions.",
   },
   {
     title: "Environment",
     path: "/environment",
     icon: "Leaf",
     description:
-      "Environmental consulting, impact assessment and sustainability solutions for a greener tomorrow.",
+      "Environmental consulting, sustainability planning and impact assessment services.",
   },
   {
-    title: "U/G Survival Buildings",
+    title: "U/G Structures",
     path: "/ug-survival",
     icon: "HardHat",
     description:
-      "Design and engineering of underground survival buildings and shelter solutions with global safety standards.",
+      "Design and engineering of underground survival buildings and safety shelters.",
   },
 ];
 

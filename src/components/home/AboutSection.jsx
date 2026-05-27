@@ -27,7 +27,7 @@ export default function AboutSection() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
           >
-            <p className="text-primary font-semibold text-sm tracking-wider uppercase mb-3">
+            <p className="text-primary font-semibold text-xl  tracking-wider uppercase mb-3">
               About Principle ACS
             </p>
             <h2 className="font-heading font-bold text-3xl sm:text-4xl lg:text-5xl text-foreground mb-6">

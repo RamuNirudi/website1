@@ -69,7 +69,7 @@ export default function TvVideoPlayer({ label = "Watch Our Story" }) {
             />
 
             {/* Video iframe */}
-            <div className="w-full aspect-video" style={{ minWidth: "480px" }}>
+            <div className="w-full aspect-video" style={{ minWidth: "430px" }}>
               {playing ? (
                 <iframe
                   key={playing ? "playing" : "idle"}

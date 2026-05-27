@@ -22,7 +22,7 @@ export default function ContactCTA() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
         >
-          <p className="text-[#ffffff] font-semibold text-sm tracking-wider uppercase mb-4">
+          <p className="text-[#ffffff] font-semibold text-xl tracking-wider uppercase mb-4">
             Ready to Build the Future Together
           </p>
           <div className="w-16 h-1 bg-primary rounded mb-6" />
